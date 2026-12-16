@@ -18,6 +18,7 @@ export const AuthProvider = ({ children }) => {
   const refreshProfile = useCallback(async () => {
     if (!localStorage.getItem('nms_token')) {
       setLoading(false);
+
       return;
     }
     try {
